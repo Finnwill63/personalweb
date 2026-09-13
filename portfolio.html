@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The portfolio — Will Cardwell</title>
+<meta name="description" content="Roughly twenty-five companies across the Nordics, Baltics and US — digital health, AI and software, marketplaces, climate and education.">
+<link rel="canonical" href="https://willcardwell.com/portfolio.html">
+<meta name="theme-color" content="#E7EBE3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Will Cardwell">
+<meta property="og:title" content="The portfolio — Will Cardwell">
+<meta property="og:description" content="Twenty-five companies that hand back real work: where my students intern, write theses and sit in on the hard calls.">
+<meta property="og:url" content="https://willcardwell.com/portfolio.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E7EBE3'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' fill='%2316211B' text-anchor='middle'%3EW%3C/text%3E%3Cpath d='M6 20h20' stroke='%232C5AA0' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,50,1;1,9..144,300..800,50,1&family=Spline+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E7EBE3;
+    --paper-2:#F4F6F0;
+    --ink:#16211B;
+    --graphite:#5B6660;
+    --pencil:#2C5AA0;
+
+    --display:"Fraunces","Iowan Old Style",Georgia,serif;
+    --body:"Spline Sans","Helvetica Neue",Arial,sans-serif;
+    --mono:"Courier Prime","Courier New",monospace;
+
+    --measure:34rem;
+    --gutter:clamp(1.25rem,5vw,4.5rem);
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);font-weight:300;
+    font-size:clamp(1rem,0.96rem + 0.2vw,1.0625rem);line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--pencil);color:var(--paper-2)}
+
+  a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--pencil)}
+  a:hover{color:var(--pencil)}
+  a:focus-visible{outline:2px solid var(--pencil);outline-offset:3px;border-radius:2px}
+
+  h1,h2,h3{font-family:var(--display);font-weight:400;font-variation-settings:"SOFT" 50,"WONK" 1;margin:0;text-wrap:balance}
+
+  .shell{max-width:74rem;margin:0 auto;padding-inline:var(--gutter)}
+
+  .annotated{
+    display:grid;
+    grid-template-columns:minmax(0,var(--measure)) minmax(0,15rem);
+    gap:clamp(1.5rem,4vw,3.5rem);align-items:start;
+  }
+  .note{
+    font-family:var(--mono);font-size:.8125rem;line-height:1.55;color:var(--pencil);
+    padding-left:1rem;border-left:1px solid rgba(44,90,160,.32);
+  }
+  .note b{font-weight:700;display:block;margin-bottom:.15rem}
+
+  .eyebrow{
+    font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--graphite);margin:0 0 1.25rem;
+  }
+
+  section{padding-block:clamp(3rem,7vw,5.5rem)}
+  section + section{border-top:1px solid rgba(22,33,27,.13)}
+
+  .masthead{
+    padding-block:1.5rem 0;display:flex;flex-wrap:wrap;gap:.75rem 2rem;
+    align-items:baseline;justify-content:space-between;
+    font-family:var(--mono);font-size:.8125rem;color:var(--graphite);
+  }
+  .masthead strong{color:var(--ink);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+  /* ---------- page head ---------- */
+  .pagehead{padding-block:clamp(2.75rem,7vw,5rem) clamp(2.5rem,6vw,4rem)}
+  .pagehead h1{
+    font-size:clamp(2rem,1.2rem + 3.4vw,3.4rem);line-height:1.08;
+    letter-spacing:-.016em;max-width:17ch;
+  }
+  .pagehead p{max-width:var(--measure);margin:1.75rem 0 0;font-size:1.0625rem;color:var(--graphite)}
+  .pagehead p em{font-style:normal;color:var(--ink)}
+
+  /* ---------- funds ---------- */
+  .funds{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:clamp(1.5rem,3vw,2.5rem);margin-top:2rem}
+  .fund{border-top:2px solid var(--ink);padding-top:1.05rem}
+  .fund h3{font-size:1.3rem;margin-bottom:.15rem}
+  .fund .role{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pencil);display:block;margin-bottom:.7rem}
+  .fund p{margin:0}
+
+  /* ---------- company index ---------- */
+  .sector{margin-top:3rem}
+  .sector:first-of-type{margin-top:2.25rem}
+  .sector > h3{
+    font-family:var(--mono);font-weight:700;font-size:.75rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--graphite);
+    padding-bottom:.7rem;border-bottom:1px solid rgba(22,33,27,.3);
+  }
+
+  .co{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 9.5rem;
+    gap:1rem clamp(1.25rem,3vw,2.5rem);
+    align-items:baseline;
+    padding-block:1.15rem;
+    border-bottom:1px solid rgba(22,33,27,.13);
+  }
+  .co:nth-child(even){background:rgba(244,246,240,.5)}
+  .co h4{
+    margin:0 0 .15rem;font-family:var(--display);font-weight:400;
+    font-variation-settings:"SOFT" 50,"WONK" 1;
+    font-size:clamp(1.2rem,1.05rem + .6vw,1.5rem);line-height:1.2;
+  }
+  .co p{margin:0;max-width:48ch;color:var(--graphite)}
+  .co h4 a{text-decoration:none;background-image:linear-gradient(var(--pencil),var(--pencil));
+    background-size:0 1px;background-repeat:no-repeat;background-position:0 92%;
+    transition:background-size .25s ease}
+  .co h4 a:hover{color:var(--pencil);background-size:100% 1px}
+  .co .tag{
+    font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--graphite);text-align:right;
+  }
+  .co .tag.board{color:var(--pencil)}
+  .co .tag.board::before{content:"\2713\00a0"}
+
+  /* ---------- outcomes ---------- */
+  .outcomes{margin:2rem 0 0;padding:0;list-style:none;display:grid;gap:1rem;max-width:46rem}
+  .outcomes li{padding-left:1.6rem;position:relative}
+  .outcomes li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:1px;background:var(--pencil)}
+  .outcomes strong{font-weight:500}
+
+  /* ---------- close ---------- */
+  .close{background:var(--ink);color:var(--paper-2)}
+  .close .eyebrow{color:rgba(231,235,227,.6)}
+  .close h2{font-size:clamp(1.6rem,1.2rem + 1.8vw,2.6rem);line-height:1.16;max-width:22ch}
+  .close p{max-width:var(--measure);margin-top:1.5rem;color:rgba(231,235,227,.78)}
+  .close a{color:var(--paper-2);text-decoration-color:rgba(231,235,227,.55)}
+  .close a:hover{color:#fff}
+  .contact{margin-top:1.75rem;font-family:var(--mono);font-size:1rem;display:grid;gap:.4rem}
+
+  footer{padding-block:2.25rem;font-family:var(--mono);font-size:.75rem;color:var(--graphite);line-height:1.7}
+
+  @media (max-width:52rem){
+    .annotated{grid-template-columns:minmax(0,1fr)}
+    .note{margin-top:1.25rem}
+    .co{grid-template-columns:minmax(0,1fr)}
+    .co .tag{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead shell">
+  <strong><a href="index.html">Will Cardwell</a></strong>
+  <span>The portfolio</span>
+</header>
+
+<main>
+
+  <section class="pagehead shell">
+    <div class="annotated">
+      <div>
+        <h1>Twenty-five companies that hand back real work.</h1>
+        <p>
+          In addition to teaching, across three funds and my own angel investments I help oversee roughly twenty-five companies in the Nordics, the Baltics and the US.
+          <em>This page is here because my students end up inside them</em> &mdash; as interns, as thesis subjects, as the analysts writing the memo on the next round.
+          The founders show up in my classrooms, and the classrooms send people back.
+        </p>
+      </div>
+      <p class="note">
+        <b>How to read the marks</b>
+        A tick means I sit on the board. Everything else is a shareholding, held directly or through a fund.
+      </p>
+    </div>
+  </section>
+
+  <!-- FUNDS -->
+  <section class="shell">
+    <p class="eyebrow">Where the capital comes from</p>
+    <div class="funds">
+      <article class="fund">
+        <h3>Metl Venture Partners</h3>
+        <span class="role">Managing Partner</span>
+        <p>A &euro;50M seed fund connecting Nordic, Baltic and Luxembourg healthtech with the Indian market. Currently investing.</p>
+      </article>
+      <article class="fund">
+        <h3>Courage Ventures Funds</h3>
+        <span class="role">Managing Partner</span>
+        <p>Seed-stage digital health, education and climate technology across Finland and the US. In its exit phase.</p>
+      </article>
+      <article class="fund">
+        <h3>Open Circle Capital</h3>
+        <span class="role">Partner</span>
+        <p>Lithuanian deep tech and enterprise software. In its exit phase.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMPANIES -->
+  <section class="shell">
+    <p class="eyebrow">The current portfolio</p>
+    <h2 style="font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);line-height:1.2;max-width:28ch">Four sectors. Some because someone ends up measurably better off, some because the return was compelling on its own.</h2>
+
+    <div class="sector">
+      <h3>Digital health &amp; life sciences</h3>
+      <div class="co">
+        <div><h4><a href="https://www.meruhealth.com" target="_blank" rel="noopener">Meru Health</a></h4><p>Therapist-guided digital programs for anxiety, depression and burnout.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.metabite.com" target="_blank" rel="noopener">Metabite</a></h4><p>AI-powered nutrition coaching built to make healthier eating stick.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://cutosense.fi" target="_blank" rel="noopener">Cutosense</a></h4><p>Smart wound monitoring that tracks healing without removing the dressing.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.saebo.com" target="_blank" rel="noopener">Saebo</a></h4><p>Award-winning devices for stroke and neurological rehabilitation, from clinic to home.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+    </div>
+
+    <div class="sector">
+      <h3>AI, software &amp; data</h3>
+      <div class="co">
+        <div><h4><a href="https://whatagraph.com" target="_blank" rel="noopener">Whatagraph</a></h4><p>Automated cross-channel marketing reporting for agencies and in-house teams.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.zapflow.com" target="_blank" rel="noopener">Zapflow</a></h4><p>Deal-flow, portfolio and fund management software for professional investors.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://attentioninsight.com" target="_blank" rel="noopener">Attention Insight</a></h4><p>Predictive eye-tracking that shows where people will look before you launch.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4>Perfection42</h4><p>Generative AI that turns product catalogs into studio-quality imagery.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://neo4j.com" target="_blank" rel="noopener">Neo4j</a></h4><p>The world&rsquo;s leading graph database for connected data.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+    </div>
+
+    <div class="sector">
+      <h3>Marketplaces, consumer &amp; media</h3>
+      <div class="co">
+        <div><h4><a href="https://billo.app" target="_blank" rel="noopener">Billo</a></h4><p>On-demand marketplace matching brands with creators making video for social ads.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://cosmethics.com" target="_blank" rel="noopener">Cosmethics</a></h4><p>Ingredient intelligence that decodes what is really in your cosmetics.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://treamer.com" target="_blank" rel="noopener">Treamer</a></h4><p>On-demand staffing platform and career network for frontline workers.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://en.siqbasketball.com/" target="_blank" rel="noopener">SportIQ</a></h4><p>Real-time shot analytics, and the maker of the SIQ smart basketball.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://monimoto.com" target="_blank" rel="noopener">Monimoto</a></h4><p>Wire-free GPS anti-theft trackers for motorcycles and other vehicles.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+    </div>
+
+    <div class="sector">
+      <h3>Climate, energy, sustainability &amp; education</h3>
+      <div class="co">
+        <div><h4><a href="https://solarbank.lt/" target="_blank" rel="noopener">Solarbank</a></h4><p>A platform for owning a share of a solar power plant remotely.</p></div>
+        <span class="tag board">Investor &amp; board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://useless.fi/" target="_blank" rel="noopener">Useless</a></h4><p>Carbon-footprint and life-cycle assessment that turns sustainability into an advantage.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.halipuu.com" target="_blank" rel="noopener">HaliPuu</a></h4><p>A family forest in Levi, Lapland, saved from felling by adopting its Arctic pines to people around the world &mdash; and opened up as a nature-experience business.</p></div>
+        <span class="tag">Investor</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.seethegood.app/" target="_blank" rel="noopener">See the Good</a></h4><p>Proving that happiness can be taught.</p></div>
+        <span class="tag board">Board</span>
+      </div>
+      <div class="co">
+        <div><h4><a href="https://www.xedu.co" target="_blank" rel="noopener">xEdu</a></h4><p>One of Europe&rsquo;s leading edtech accelerators &mdash; 175 founders through the program to date.</p></div>
+        <span class="tag board">Chair</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTCOMES -->
+  <section class="shell">
+    <p class="eyebrow">Earlier chapters</p>
+    <div class="annotated">
+      <div>
+        <h2 style="font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);line-height:1.2">The ones that finished.</h2>
+        <ul class="outcomes">
+          <li><strong>Iobox</strong> &mdash; acquired by Telef&oacute;nica in 2000, at the time one of Finland&rsquo;s largest venture outcomes.</li>
+          <li><strong>Digia</strong> &mdash; listed on the Helsinki exchange in 2006.</li>
+          <li><strong>Valimo Wireless</strong> &mdash; the world leader in mobile authentication, acquired by Gemalto in 2010. I was its growth-phase CEO, and on the board before and after.</li>
+          <li><strong>Frends Technology</strong> (HiQ), <strong>Imbera Electronics</strong> (GE) and <strong>Aito Technologies</strong> (EXFO) &mdash; trade sales from the Eqvitec and Conor portfolios.</li>
+        </ul>
+        <p style="max-width:var(--measure);margin-top:1.75rem;color:var(--graphite)">
+          Across 1998&ndash;2003 at Eqvitec Partners I managed or co-managed eight investments returning 1.75x with an 80% gross IRR. Five of the eight returned less than their capital. Both halves of that sentence are worth teaching.
+        </p>
+      </div>
+      <p class="note">
+        <b>Why the losses are listed</b>
+        A portfolio page that shows only winners teaches the wrong lesson about venture capital. Students should see the shape of the distribution.
+      </p>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="close">
+    <div class="shell">
+      <p class="eyebrow">For students and program partners</p>
+      <h2>If one of these is close to what you want to work on, say so.</h2>
+      <p>Internships, thesis projects and independent work get placed inside these companies and funds where the fit is real and the company has something they actually need done. Tell me which one and why.</p>
+      <div class="contact">
+        <a href="mailto:william.cardwell@gmail.com">william.cardwell@gmail.com</a>
+        <a href="index.html">&larr; Back to the mindset</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="shell">
+  Holdings are direct or through Metl Venture Partners, Courage Ventures and Open Circle Capital.
+</footer>
+
+</body>
+</html>
