@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finland’s startup ecosystem — Will Cardwell</title>
+<meta name="description" content="A short guide to Finland’s startup ecosystem for visitors and partners: key figures, companies, investors, where to start and what to read.">
+<link rel="canonical" href="https://willcardwell.com/ecosystem.html">
+<meta name="theme-color" content="#E7EBE3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Will Cardwell">
+<meta property="og:title" content="Finland’s startup ecosystem — Will Cardwell">
+<meta property="og:description" content="A short guide to Finland’s startup ecosystem for visitors and partners: key figures, companies, investors, where to start and what to read.">
+<meta property="og:url" content="https://willcardwell.com/ecosystem.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E7EBE3'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' fill='%2316211B' text-anchor='middle'%3EW%3C/text%3E%3Cpath d='M6 20h20' stroke='%232C5AA0' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,50,1;1,9..144,300..800,50,1&family=Spline+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E7EBE3;
+    --paper-2:#F4F6F0;
+    --ink:#16211B;
+    --graphite:#5B6660;
+    --pencil:#2C5AA0;
+
+    --display:"Fraunces","Iowan Old Style",Georgia,serif;
+    --body:"Spline Sans","Helvetica Neue",Arial,sans-serif;
+    --mono:"Courier Prime","Courier New",monospace;
+
+    --measure:34rem;
+    --gutter:clamp(1.25rem,5vw,4.5rem);
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);font-weight:300;
+    font-size:clamp(1rem,0.96rem + 0.2vw,1.0625rem);line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--pencil);color:var(--paper-2)}
+
+  a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--pencil)}
+  a:hover{color:var(--pencil)}
+  a:focus-visible{outline:2px solid var(--pencil);outline-offset:3px;border-radius:2px}
+
+  h1,h2,h3{font-family:var(--display);font-weight:400;font-variation-settings:"SOFT" 50,"WONK" 1;margin:0;text-wrap:balance}
+
+  .shell{max-width:74rem;margin:0 auto;padding-inline:var(--gutter)}
+
+  .annotated{
+    display:grid;
+    grid-template-columns:minmax(0,var(--measure)) minmax(0,15rem);
+    gap:clamp(1.5rem,4vw,3.5rem);align-items:start;
+  }
+  .note{
+    font-family:var(--mono);font-size:.8125rem;line-height:1.55;color:var(--pencil);
+    padding-left:1rem;border-left:1px solid rgba(44,90,160,.32);
+  }
+  .note b{font-weight:700;display:block;margin-bottom:.15rem}
+
+  .eyebrow{
+    font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--graphite);margin:0 0 1.25rem;
+  }
+
+  section{padding-block:clamp(3rem,7vw,5.5rem)}
+  section + section{border-top:1px solid rgba(22,33,27,.13)}
+
+  .masthead{
+    padding-block:1.5rem 0;display:flex;flex-wrap:wrap;gap:.75rem 2rem;
+    align-items:baseline;justify-content:space-between;
+    font-family:var(--mono);font-size:.8125rem;color:var(--graphite);
+  }
+  .masthead strong{color:var(--ink);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+  /* ---------- page head ---------- */
+  .pagehead{padding-block:clamp(2.75rem,7vw,5rem) clamp(2.5rem,6vw,4rem)}
+  .pagehead h1{
+    font-size:clamp(2rem,1.2rem + 3.4vw,3.4rem);line-height:1.08;
+    letter-spacing:-.016em;max-width:17ch;
+  }
+  .pagehead p{max-width:var(--measure);margin:1.75rem 0 0;font-size:1.0625rem;color:var(--graphite)}
+  .pagehead p em{font-style:normal;color:var(--ink)}
+
+  /* ---------- ecosystem page ---------- */
+  .pagehead h1{max-width:20ch}
+  section{scroll-margin-top:1rem}
+  section h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.4rem);line-height:1.2;margin-bottom:1.25rem}
+  section h3{font-size:1.35rem;line-height:1.25;margin:2.75rem 0 .6rem}
+  section > p,.pagehead p{max-width:42rem}
+  section > p{margin:1rem 0}
+  strong{font-weight:500}
+  .toc{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:2.5rem;font-family:var(--mono);font-size:.8125rem}
+
+  .stats{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem clamp(1.5rem,3vw,2.5rem)}
+  .stats li{border-top:2px solid var(--ink);padding-top:.9rem}
+  .stats b{display:block;font-family:var(--display);font-weight:400;font-size:2.4rem;line-height:1.1}
+  .stats p{margin:.5rem 0 .6rem}
+  small,.qual{font-family:var(--mono);font-size:.75rem;color:var(--graphite);line-height:1.5}
+
+  .stages{list-style:none;margin:2rem 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.75rem}
+  .stages li{position:relative;border-top:2px solid var(--ink);padding-top:1rem}
+  .stages li:not(:last-child)::after{content:"\2192";position:absolute;top:-.86em;right:-1.45rem;color:var(--pencil);background:var(--paper);padding:0 .2rem}
+  .stages h3{font-size:1.15rem;margin:0 0 .5rem;line-height:1.25}
+  .stages p{margin:0 0 .8rem;font-size:.9375rem;line-height:1.5}
+  .stages .who{color:var(--graphite)}
+  .stages .who span{display:block;font-family:var(--mono);font-size:.75rem;color:var(--pencil)}
+
+  .chart{margin:2rem 0;max-width:46rem}
+  .chart figcaption{font-weight:500;margin-bottom:.4rem}
+  .legend{display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;margin:0 0 1.1rem;font-size:.875rem}
+  .legend i{display:inline-block;width:.75rem;height:.75rem;border-radius:2px;margin-right:.45rem}
+  .bar{position:relative;display:grid;grid-template-columns:3rem 1fr;align-items:center;padding:.3rem 0}
+  .bar:focus-visible{outline:2px solid var(--pencil);outline-offset:2px}
+  .yr,.track em{font-family:var(--mono);font-size:.875rem;font-style:normal;font-variant-numeric:tabular-nums}
+  .track{display:flex;align-items:center;gap:2px;padding-right:3.25rem}
+  .track i{height:1.35rem;flex:none}
+  .track em{padding-left:.45rem;white-space:nowrap}
+  i.f{background:#2C5AA0}
+  i.o{background:#77837C}
+  .track i.o{border-radius:0 4px 4px 0}
+  .tip{display:none;position:absolute;left:3rem;bottom:100%;z-index:2;background:var(--ink);color:var(--paper-2);font-size:.8125rem;line-height:1.4;padding:.4rem .7rem;border-radius:4px}
+  .bar:hover .tip,.bar:focus .tip{display:block}
+  details{margin-top:1rem;font-size:.9375rem}
+  summary{cursor:pointer;color:var(--pencil);font-family:var(--mono);font-size:.8125rem}
+
+  .dash{margin:1.25rem 0;padding:0;list-style:none;display:grid;gap:.8rem;max-width:42rem}
+  .dash li{padding-left:1.6rem;position:relative}
+  .dash li::before{content:"";position:absolute;left:0;top:.8em;width:.6rem;height:1px;background:var(--pencil)}
+
+  .scroll{overflow-x:auto}
+  .grid{width:100%;border-collapse:collapse;margin:1.5rem 0;line-height:1.5}
+  .grid thead th{font-family:var(--mono);font-weight:400;font-size:.75rem;letter-spacing:.06em;color:var(--graphite);text-align:left;vertical-align:bottom;padding:0 1rem .6rem 0;border-bottom:1px solid rgba(22,33,27,.3)}
+  .grid tbody th,.grid td{text-align:left;vertical-align:baseline;padding:.75rem 1rem .75rem 0;border-bottom:1px solid rgba(22,33,27,.13)}
+  .grid tbody th{font-weight:400;width:34%}
+  .compare td,.compare thead th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+  .compare td{font-family:var(--mono)}
+  .compare .qual{display:block}
+
+  @media (max-width:60rem){
+    .stages{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+    .stages li:not(:last-child)::after{content:none}
+  }
+  @media (max-width:40rem){
+    .stack:not(.num) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    .stack:not(.num),.stack:not(.num) tbody,.stack:not(.num) tr,.stack:not(.num) th,.stack:not(.num) td{display:block;width:auto}
+    .stack:not(.num) tr{padding:.8rem 0;border-bottom:1px solid rgba(22,33,27,.13)}
+    .stack:not(.num) tbody th,.stack:not(.num) td{border:0;padding:.1rem 0}
+    .stack:not(.num) tbody th{font-weight:500}
+    .stack:not(.num) td{color:var(--graphite)}
+    .stack:not(.num) td::before{content:attr(data-label) ": ";font-family:var(--mono);font-size:.75rem}
+    .compare{font-size:.8125rem}
+    .compare tbody th{width:32%}
+    .compare tbody th,.compare td,.compare thead th{padding-right:.4rem}
+    .compare thead th{letter-spacing:0;font-size:.6875rem}
+  }
+  @media (max-width:52rem){
+    .annotated{grid-template-columns:minmax(0,1fr)}
+    .note{margin-top:1.25rem}
+  }
+
+  /* ---------- close ---------- */
+  .close{background:var(--ink);color:var(--paper-2)}
+  .close .eyebrow{color:rgba(231,235,227,.6)}
+  .close h2{font-size:clamp(1.6rem,1.2rem + 1.8vw,2.6rem);line-height:1.16;max-width:22ch}
+  .close p{max-width:var(--measure);margin-top:1.5rem;color:rgba(231,235,227,.78)}
+  .close a{color:var(--paper-2);text-decoration-color:rgba(231,235,227,.55)}
+  .close a:hover{color:#fff}
+  .contact{margin-top:1.75rem;font-family:var(--mono);font-size:1rem;display:grid;gap:.4rem}
+
+  footer{padding-block:2.25rem;font-family:var(--mono);font-size:.75rem;color:var(--graphite);line-height:1.7}
+
+</style>
+</head>
+<body>
+
+<header class="masthead shell">
+  <strong><a href="index.html">Will Cardwell</a></strong>
+  <span><a href="portfolio.html">The portfolio</a> &middot; Finland’s startup ecosystem</span>
+</header>
+
+<main>
+
+  <section class="pagehead shell">
+    <div class="annotated">
+      <div>
+        <h1>Finland’s startup ecosystem: a short guide for visitors and partners</h1>
+        <p>Finland has 5.6 million people, about 1,800 early-stage startups and 13 companies that have reached a $1 billion valuation or sale. This page explains how the system works, who is in it and where to read more.</p>
+      </div>
+      <p class="note">
+        <b>About the figures</b>
+        Figures are the latest published on December 31, 2026.
+      </p>
+    </div>
+    <nav class="toc" aria-label="On this page"><a href="#numbers">Finland in six numbers</a><a href="#how">How the ecosystem works</a><a href="#funding">Funding over time</a><a href="#research">Companies from university research</a><a href="#who">Who’s who</a><a href="#neighbors">Finland beside its neighbors</a><a href="#read">Read more</a><a href="#about">About this page</a></nav>
+  </section>
+
+  <section class="shell" id="numbers">
+<h2>Finland in six numbers</h2>
+<ul class="stats"><li><b>1,817</b><p>Early-stage startups: under €10M revenue, under 10 years old, and recently funded or fast-growing</p><small>2024 &middot; <a href="https://paaomasijoittajat.fi/app/uploads/Startup-study-2026-vF.pdf" target="_blank" rel="noopener">Startup Study 2026</a>, p. 28</small></li>
+<li><b>35</b><p>Scaleups: at least €10M revenue, and recently funded or fast-growing</p><small>2024 &middot; Startup Study 2026, p. 28</small></li>
+<li><b>43,000</b><p>People employed in Finland by companies that began as startups (estimate)</p><small>2024 &middot; Startup Study 2026, p. 15</small></li>
+<li><b>€952M</b><p>R&amp;D spending by those companies, about 16% of all business R&amp;D</p><small>2024 &middot; Startup Study 2026, p. 16</small></li>
+<li><b>€1.9B</b><p>Equity raised by Finnish startups, a record; about 72% came from abroad</p><small>2025 &middot; <a href="https://paaomasijoittajat.fi/app/uploads/VC_Finland_2025.pdf" target="_blank" rel="noopener">Venture Capital in Finland 2025</a>, April 8, 2026</small></li>
+<li><b>13</b><p>Companies based in Finland that reached a $1B valuation or sale, including those since sold or now public</p><small>To October 2026 &middot; <a href="https://dealroom.co/charts/finland-startups-2026" target="_blank" rel="noopener">Dealroom, Finland in 2026</a>, October 2, 2026</small></li>
+</ul>
+</section>
+
+  <section class="shell" id="how">
+<h2>How the ecosystem works</h2>
+<p>Most Finnish startups pass through some of these stages, though rarely all of them and not always in this order.</p>
+<ol class="stages"><li><h3>1. Research and ideas</h3><p>Universities and the state research center VTT turn research into companies</p><p class="who"><span>Who to know</span>Aalto, University of Helsinki, VTT LaunchPad</p></li>
+<li><h3>2. First support</h3><p>Incubators, campuses and city programs help teams start, often free of charge</p><p class="who"><span>Who to know</span>Campus incubators, Maria 01, city startup services</p></li>
+<li><h3>3. First money</h3><p>Angels, Finnish early-stage funds and public R&amp;D funding</p><p class="who"><span>Who to know</span>FiBAN, the funds below, Business Finland</p></li>
+<li><h3>4. Growth</h3><p>Larger rounds, with foreign investors much more involved</p><p class="who"><span>Who to know</span>Tesi, pension insurers, international funds</p></li>
+<li><h3>5. Going public or sale</h3><p>Companies go public or are bought; about 30 exits a year in 2020–2025</p><p class="who"><span>Who to know</span>Nasdaq Helsinki, foreign and Finnish buyers</p></li>
+</ol>
+<p>Foreign investors took part in 60% of second funding rounds in 2021–2026, up from 25% in 2010–2015 (<a href="https://paaomasijoittajat.fi/app/uploads/Startup-study-2026-vF.pdf" target="_blank" rel="noopener">Startup Study 2026</a>, p. 41). The study counts some closures as exits, so “about 30 a year” (p. 35) is not only successful sales.</p>
+</section>
+
+  <section class="shell" id="funding">
+<h2>Funding over time</h2>
+<p>Funding fell by almost half in 2023 and reached a record in 2025.</p>
+<figure class="chart"><figcaption>Equity raised by Finnish startups, € million</figcaption><p class="legend"><span><i class="f"></i>Venture and growth funds</span><span><i class="o"></i>Companies, pension insurers, angels and others</span></p>
+<div class="bar" tabindex="0"><span class="yr">2021</span><span class="track"><i class="f" style="width:42.35%"></i><i class="o" style="width:23.70%"></i><em>1,321</em></span><span class="tip" role="tooltip">2021: 1,321 in total. Venture and growth funds 847, other investors 474</span></div>
+<div class="bar" tabindex="0"><span class="yr">2022</span><span class="track"><i class="f" style="width:45.35%"></i><i class="o" style="width:37.85%"></i><em>1,664</em></span><span class="tip" role="tooltip">2022: 1,664 in total. Venture and growth funds 907, other investors 757</span></div>
+<div class="bar" tabindex="0"><span class="yr">2023</span><span class="track"><i class="f" style="width:19.85%"></i><i class="o" style="width:22.90%"></i><em>855</em></span><span class="tip" role="tooltip">2023: 855 in total. Venture and growth funds 397, other investors 458</span></div>
+<div class="bar" tabindex="0"><span class="yr">2024</span><span class="track"><i class="f" style="width:23.90%"></i><i class="o" style="width:47.40%"></i><em>1,426</em></span><span class="tip" role="tooltip">2024: 1,426 in total. Venture and growth funds 478, other investors 948</span></div>
+<div class="bar" tabindex="0"><span class="yr">2025</span><span class="track"><i class="f" style="width:38.25%"></i><i class="o" style="width:57.25%"></i><em>1,910</em></span><span class="tip" role="tooltip">2025: 1,910 in total. Venture and growth funds 765, other investors 1,145</span></div>
+<details><summary>Show the figures as a table</summary><div class="scroll"><table class="grid stack num"><thead><tr><th scope="col">Year</th><th scope="col">All investors, € million</th><th scope="col">Of which venture and growth funds, € million</th></tr></thead><tbody><tr><th scope="row">2021</th><td data-label="All investors, € million">1,321</td><td data-label="Of which venture and growth funds, € million">847</td></tr>
+<tr><th scope="row">2022</th><td data-label="All investors, € million">1,664</td><td data-label="Of which venture and growth funds, € million">907</td></tr>
+<tr><th scope="row">2023</th><td data-label="All investors, € million">855</td><td data-label="Of which venture and growth funds, € million">397</td></tr>
+<tr><th scope="row">2024</th><td data-label="All investors, € million">1,426</td><td data-label="Of which venture and growth funds, € million">478</td></tr>
+<tr><th scope="row">2025</th><td data-label="All investors, € million">1,910</td><td data-label="Of which venture and growth funds, € million">765</td></tr>
+</tbody></table></div>
+</details></figure>
+<p>Source: <a href="https://paaomasijoittajat.fi/app/uploads/VC_Finland_2025.pdf" target="_blank" rel="noopener">Finnish Venture Capital Association</a>, April 8, 2026.</p>
+<p><strong>What is counted.</strong> Equity invested in Finnish startups by Finnish and foreign investors. The full bar adds companies, pension insurers, angels and others to the funds. Other sources use other definitions, so their totals differ.</p>
+<p><strong>A few large rounds matter a great deal.</strong> ICEYE’s 2026 round made up 62% of the money raised in Finland from January to September 23, 2026, on <a href="https://dealroom.co/charts/finland-startups-2026" target="_blank" rel="noopener">Dealroom’s count</a>. That count includes shares sold by existing owners: ICEYE itself reports <a href="https://iceye.com/newsroom/press-releases/iceye-leads-a-new-era-of-sovereign-intelligence-from-space-with-1b-funding-round" target="_blank" rel="noopener">€450M of new equity in a total of more than €1B</a> (June 9, 2026).</p>
+</section>
+
+  <section class="shell" id="research">
+<h2>Companies from university research</h2>
+<p>Finland ranks second in Europe, behind Switzerland, for the value of its research spinouts per inhabitant. A spinout is a company built on work from a university or research center. Dealroom counts 136 in Finland since 1990 in deep tech and life sciences that have raised venture capital, with a combined value of $22.1 billion.</p>
+<ul class="dash"><li><strong>Universities:</strong> Aalto University ranks 8th in Europe, and the University of Helsinki 36th. ICEYE and IQM account for much of Aalto’s position.</li><li><strong>Strongest fields:</strong> Finland has 0.7% of Europe’s population but <a href="https://dealroom.co/charts/fi-spinouts-sectors.html" target="_blank" rel="noopener">6.5% of its quantum spinouts and 5.3% of its space spinouts</a>. The numbers are small: 7 and 6 companies.</li></ul>
+<p>Source: <a href="https://dealroom.co/resources/finnish-spinouts-2026/" target="_blank" rel="noopener">Dealroom, Finnish spinouts 2026</a>, November 21, 2026. Values are Dealroom’s estimates.</p>
+</section>
+
+  <section class="shell" id="who">
+<h2>Who’s who</h2>
+<h3>Companies that reached $1 billion</h3>
+<p>These are all 13 companies on <a href="https://dealroom.co/charts/finland-startups-2026" target="_blank" rel="noopener">Dealroom’s list for Finland</a> of October 2, 2026.</p>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">Company</th><th scope="col">What it does</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="https://aiven.io/" target="_blank" rel="noopener">Aiven</a></th><td data-label="What it does">Managed open-source data platform</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://bluefors.com/" target="_blank" rel="noopener">Bluefors</a></th><td data-label="What it does">Cooling systems for quantum technology</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.hmd.com/" target="_blank" rel="noopener">HMD</a></th><td data-label="What it does">Mobile phones</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.hostaway.com/" target="_blank" rel="noopener">Hostaway</a></th><td data-label="What it does">Software for vacation rentals</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://iceye.com/newsroom/press-releases/iceye-leads-a-new-era-of-sovereign-intelligence-from-space-with-1b-funding-round" target="_blank" rel="noopener">ICEYE</a></th><td data-label="What it does">Radar satellites</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://iqm.tech/" target="_blank" rel="noopener">IQM</a></th><td data-label="What it does">Quantum computers</td><td data-label="Status">Went public 2026</td></tr>
+<tr><th scope="row"><a href="https://ouraring.com/" target="_blank" rel="noopener">Oura</a></th><td data-label="What it does">Smart ring for sleep and health</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.relexsolutions.com/" target="_blank" rel="noopener">RELEX Solutions</a></th><td data-label="What it does">Retail and supply chain planning</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.rovio.com/" target="_blank" rel="noopener">Rovio</a></th><td data-label="What it does">Angry Birds games</td><td data-label="Status">Bought by Sega, 2023</td></tr>
+<tr><th scope="row"><a href="https://playfinland.fi/studios/small-giant-games" target="_blank" rel="noopener">Small Giant Games</a></th><td data-label="What it does">Mobile games</td><td data-label="Status">Bought by Zynga, 2018</td></tr>
+<tr><th scope="row"><a href="https://supercell.com/en/" target="_blank" rel="noopener">Supercell</a></th><td data-label="What it does">Mobile games</td><td data-label="Status">Majority owned by a Tencent-led group since 2016</td></tr>
+<tr><th scope="row"><a href="https://verda.com/" target="_blank" rel="noopener">Verda</a></th><td data-label="What it does">Cloud computing for AI</td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://wolt.com/" target="_blank" rel="noopener">Wolt</a></th><td data-label="What it does">Food and grocery delivery</td><td data-label="Status">Bought by DoorDash, 2022</td></tr>
+</tbody></table></div>
+<h3>Newer companies with a large round</h3>
+<p>These companies raised at least €30M of new equity in one round between January 2025 and December 2026, and are not in the table above.</p>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">Company</th><th scope="col">What it does</th><th scope="col">Largest round</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="https://hycamite.com/" target="_blank" rel="noopener">Hycamite</a></th><td data-label="What it does">Low-carbon hydrogen and carbon from methane</td><td data-label="Largest round"><a href="https://funding.tech.eu/deals/804CE984-3F7A-4E47-8A23-F1B420A5BE5D" target="_blank" rel="noopener">€44M, January 2025</a></td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="http://www.ixieyewear.com" target="_blank" rel="noopener">IXI</a></th><td data-label="What it does">Autofocus glasses, still in development</td><td data-label="Largest round"><a href="https://funding.tech.eu/deals/C865B49B-6552-4939-8233-ED6035BE447E" target="_blank" rel="noopener">€32M, April 2025</a></td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.helsinki.fi/en/news/innovations/kasvu-therapeutics-develops-novel-way-treat-depression" target="_blank" rel="noopener">Kasvu Therapeutics</a></th><td data-label="What it does">Drug candidate for depression, not yet tested in people</td><td data-label="Largest round"><a href="https://www.helsinki.fi/en/news/innovations/kasvu-therapeutics-develops-novel-way-treat-depression" target="_blank" rel="noopener">€30M, September 2026</a></td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://nestai.com/" target="_blank" rel="noopener">NestAI</a></th><td data-label="What it does">AI for defense</td><td data-label="Largest round"><a href="https://thenextweb.com/news/nestai-finland-estonia-sovereign-defence-ai" target="_blank" rel="noopener">€100M, November 2025</a></td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://www.reorbit.space" target="_blank" rel="noopener">ReOrbit</a></th><td data-label="What it does">Satellites</td><td data-label="Largest round"><a href="https://funding.tech.eu/deals/08F2BFC1-2B46-4655-9A23-CD5E8EDE7331" target="_blank" rel="noopener">€45M, September 2025</a></td><td data-label="Status">Private</td></tr>
+<tr><th scope="row"><a href="https://sensofusion.com/ipo/" target="_blank" rel="noopener">Sensofusion</a></th><td data-label="What it does">Drone detection and countermeasures</td><td data-label="Largest round"><a href="https://dealroom.co/companies/sensofusion/" target="_blank" rel="noopener">€45M, early 2026</a></td><td data-label="Status"><a href="https://sixtynorth.fi/articles/sensofusion-nasdaq-helsinki-debut" target="_blank" rel="noopener">Went public October 2026</a></td></tr>
+<tr><th scope="row"><a href="https://investors.steadyenergy.com/en/ipo" target="_blank" rel="noopener">Steady Energy</a></th><td data-label="What it does">Small nuclear reactors for heating</td><td data-label="Largest round"><a href="https://funding.tech.eu/deals/12E1A9C7-7E6F-4F6F-B07A-B9020E37831A" target="_blank" rel="noopener">€32M, July 2025</a></td><td data-label="Status"><a href="https://tesi.fi/en/news-item/steady-energy-ipo-first-north/" target="_blank" rel="noopener">Went public October 2026</a></td></tr>
+</tbody></table></div>
+<h3>Investors</h3>
+<p>These Finland-based investors each backed at least five Finnish companies in new equity rounds between January 2025 and December 2026, in the list of rounds I keep. They are in alphabetical order. The list relies on published investor names, so some active investors will be missing.</p>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">Investor</th><th scope="col">Type and focus</th></tr></thead><tbody><tr><th scope="row"><a href="https://firstfellow.com" target="_blank" rel="noopener">First Fellow Partners</a></th><td data-label="Type and focus">Private firm investing its own capital in technology companies</td></tr>
+<tr><th scope="row"><a href="https://gorillacapital.fi" target="_blank" rel="noopener">Gorilla Capital</a></th><td data-label="Type and focus">Early-stage fund; capital-efficient companies</td></tr>
+<tr><th scope="row"><a href="https://innovestorgroup.com" target="_blank" rel="noopener">Innovestor</a></th><td data-label="Type and focus">Investment manager with venture funds</td></tr>
+<tr><th scope="row"><a href="https://www.inventure.vc" target="_blank" rel="noopener">Inventure</a></th><td data-label="Type and focus">Seed fund; Nordic and Baltic founders, all sectors</td></tr>
+<tr><th scope="row"><a href="https://www.lifelineventures.com/companies/" target="_blank" rel="noopener">Lifeline Ventures</a></th><td data-label="Type and focus">Early-stage fund, all sectors</td></tr>
+<tr><th scope="row"><a href="https://maki.vc" target="_blank" rel="noopener">Maki.vc</a></th><td data-label="Type and focus">Early-stage fund; deep tech and consumer</td></tr>
+<tr><th scope="row"><a href="https://www.stephenindustries.com" target="_blank" rel="noopener">Stephen Industries</a></th><td data-label="Type and focus">Family office; health, deep and green technology</td></tr>
+<tr><th scope="row"><a href="https://superherocapital.com" target="_blank" rel="noopener">Superhero Capital</a></th><td data-label="Type and focus">Early-stage fund; software, Finland and the Baltics</td></tr>
+<tr><th scope="row"><a href="https://tesi.fi" target="_blank" rel="noopener">Tesi</a></th><td data-label="Type and focus">State-owned investor in companies and funds</td></tr>
+<tr><th scope="row"><a href="https://www.varma.fi/en/this-is-varma/" target="_blank" rel="noopener">Varma</a></th><td data-label="Type and focus">Pension insurer; mostly larger rounds</td></tr>
+<tr><th scope="row"><a href="https://voimaventures.com" target="_blank" rel="noopener">Voima Ventures</a></th><td data-label="Type and focus">Science-based deep tech fund</td></tr>
+</tbody></table></div>
+<h3>Where to start</h3>
+<p>Each organization here does a job a visitor or partner may need. All are public, university-based, member-based or nonprofit, and work nationally or lead in their city.</p>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">If you want to…</th><th scope="col">Start with</th></tr></thead><tbody><tr><th scope="row">Set up, invest or recruit in the capital region</th><td data-label="Start with"><a href="https://www.helsinkipartners.com/" target="_blank" rel="noopener">Helsinki Partners</a></td></tr>
+<tr><th scope="row">Understand public R&amp;D funding</th><td data-label="Start with"><a href="https://www.businessfinland.fi/en/" target="_blank" rel="noopener">Business Finland</a></td></tr>
+<tr><th scope="row">Understand state loans and guarantees</th><td data-label="Start with"><a href="https://www.finnvera.fi/eng" target="_blank" rel="noopener">Finnvera</a></td></tr>
+<tr><th scope="row">Meet many startups in one place</th><td data-label="Start with"><a href="https://maria.io" target="_blank" rel="noopener">Maria 01</a>, a Helsinki campus with 230+ member startups</td></tr>
+<tr><th scope="row">Meet the whole scene in two days</th><td data-label="Start with"><a href="https://www.slush.org/" target="_blank" rel="noopener">Slush</a>, Helsinki; next on December 1–2, 2027</td></tr>
+<tr><th scope="row">Find companies from research</th><td data-label="Start with"><a href="https://startupcenter.aalto.fi/" target="_blank" rel="noopener">Aalto Startup Center</a>, <a href="https://www.helsinki.fi/en/helsinki-innovation-services" target="_blank" rel="noopener">Helsinki Innovation Services</a>, <a href="https://www.vttresearch.com/vtt-launchpad" target="_blank" rel="noopener">VTT LaunchPad</a></td></tr>
+<tr><th scope="row">Find student and campus teams</th><td data-label="Start with"><a href="https://www.hel.fi/en/business-and-work/campus-incubators-programme" target="_blank" rel="noopener">Helsinki Campus Incubators Programme</a></td></tr>
+<tr><th scope="row">Reach funds, angels or founders</th><td data-label="Start with"><a href="https://paaomasijoittajat.fi/en/" target="_blank" rel="noopener">Finnish Venture Capital Association</a>, <a href="https://www.fiban.org" target="_blank" rel="noopener">FiBAN</a> for angels, <a href="https://startupyhteiso.com/" target="_blank" rel="noopener">Finnish Startup Community</a> for founders</td></tr>
+<tr><th scope="row">Work on defense and dual use</th><td data-label="Start with"><a href="https://www.espoo.fi/en/news/2026/08/nordics-leading-dual-use-deep-tech-hub-expands-and-unites-helsinki-regions-defence-ecosystem" target="_blank" rel="noopener">Defence Tech Hub</a>, Espoo; over 100 companies</td></tr>
+<tr><th scope="row">Go beyond the capital region</th><td data-label="Start with"><a href="https://www.startuptampere.fi/" target="_blank" rel="noopener">Startup.Tampere</a>, <a href="https://businessturku.fi/en/turku-startup-hub" target="_blank" rel="noopener">Turku Startup Hub</a>, <a href="https://www.businessoulu.com/en/businesses-and-entrepreneurs/starting-a-business/services-for-startups/" target="_blank" rel="noopener">BusinessOulu</a></td></tr>
+</tbody></table></div>
+</section>
+
+  <section class="shell" id="neighbors">
+<h2>Finland beside its neighbors</h2>
+<p>Finland raises a lot of venture capital per person, but has fewer startups per person than Sweden, Denmark or Estonia.</p>
+<div class="scroll"><table class="grid compare"><thead><tr><th scope="col">Measure</th><th scope="col">Finland</th><th scope="col">Sweden</th><th scope="col">Denmark</th><th scope="col">Estonia</th></tr></thead><tbody><tr><th scope="row">Venture capital per person, 2025<span class="qual">Source: <a href="https://dealroom.co/charts/finland-startups-2026" target="_blank" rel="noopener">Dealroom</a></span></th><td>$395</td><td>$347</td><td>$305</td><td>$280</td></tr>
+<tr><th scope="row">Companies that reached $1B, per million people, 2026<span class="qual">Source: Dealroom</span></th><td>2.3</td><td>4.5</td><td>2.5</td><td>1.5</td></tr>
+<tr><th scope="row">Startups per million people, 2025 edition year<span class="qual">Source: <a href="https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/european-startup-and-scaleup-scoreboard-country-reports_en" target="_blank" rel="noopener">EU Startup and Scaleup Scoreboard 2026</a></span></th><td>636</td><td>882</td><td>723</td><td>823</td></tr>
+<tr><th scope="row">Overall innovation score, EU = 100, 2026<span class="qual">Source: <a href="https://ec.europa.eu/assets/rtd/eis/2026/ec_rtd_eis-country-profile-fi.pdf" target="_blank" rel="noopener">European Innovation Scoreboard 2026</a></span></th><td>124</td><td>139</td><td>135</td><td>109</td></tr>
+</tbody></table></div>
+<p>One very large round can change a small country’s position. The 2025 figure for Finland includes Oura, which raised about $900M. The EU counts startups more broadly than the Startup Study: 3,573 in Finland, against 1,817 early-stage startups above.</p>
+</section>
+
+  <section class="shell" id="read">
+<h2>Read more</h2>
+<h3>Recent research</h3>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">Publication</th><th scope="col">Date</th><th scope="col">Why it matters</th></tr></thead><tbody><tr><th scope="row"><a href="https://dealroom.co/european-spinouts-report-2026/" target="_blank" rel="noopener">European Spinouts Report 2026</a>, Dealroom and partners</th><td data-label="Date">November 18, 2026</td><td data-label="Why it matters">Puts university spinouts in European context; the download asks for your details</td></tr>
+<tr><th scope="row"><a href="https://dealroom.co/reports/nordic-defence-tech-report-2026/" target="_blank" rel="noopener">Nordic Defence Tech Report 2026</a>, Dealroom and Danske Bank</th><td data-label="Date">November 2026</td><td data-label="Why it matters">Finnish defense and dual-use startups raised $357 per inhabitant since 2025, against $8 in Sweden</td></tr>
+<tr><th scope="row"><a href="https://paaomasijoittajat.fi/app/uploads/Startup-study-2026-vF.pdf" target="_blank" rel="noopener">Startup Study 2026</a>, Tesi, Finnish Startup Community and FVCA</th><td data-label="Date">November 13, 2026</td><td data-label="Why it matters">The best single source on Finnish startups; fewer are founded, while the leading ones grow stronger</td></tr>
+<tr><th scope="row"><a href="https://dealroom.co/charts/finland-startups-2026" target="_blank" rel="noopener">Finland in 2026</a>, Dealroom</th><td data-label="Date">October 2, 2026</td><td data-label="Why it matters">A quick, current view of funding, sectors and $1B companies</td></tr>
+<tr><th scope="row"><a href="https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/european-startup-and-scaleup-scoreboard-country-reports_en" target="_blank" rel="noopener">European Startup and Scaleup Scoreboard</a>, European Commission</th><td data-label="Date">May 29, 2026</td><td data-label="Why it matters">The first edition; <a href="https://www.businessfinland.fi/en/whats-new/news/2026/finland-third-in-the-esss-report/" target="_blank" rel="noopener">Finland ranks third in the EU</a>, behind Estonia and Sweden</td></tr>
+<tr><th scope="row"><a href="https://paaomasijoittajat.fi/app/uploads/VC_Finland_2025.pdf" target="_blank" rel="noopener">Venture Capital in Finland 2025</a>, FVCA</th><td data-label="Date">April 8, 2026</td><td data-label="Why it matters">The standard annual funding figures</td></tr>
+<tr><th scope="row"><a href="https://impact.slush.org/finnish-founder-survey-2026.html" target="_blank" rel="noopener">Finnish Founder Survey 2026</a>, Slush</th><td data-label="Date">2026</td><td data-label="Why it matters">53% of 310 respondents have considered or are planning to move their company abroad; how they were chosen is not stated</td></tr>
+<tr><th scope="row"><a href="https://startupyhteiso.com/wp-content/uploads/Helsinki-Startup-Report-Final.pdf" target="_blank" rel="noopener">Helsinki Startup Report</a>, Finnish Startup Community, funded by the City of Helsinki</th><td data-label="Date">January 2026</td><td data-label="Why it matters">The capital in detail: 22,300 startup jobs in 2023, up from about 1,200 in 2005</td></tr>
+<tr><th scope="row"><a href="https://tesi.fi/wp-content/uploads/2025/12/Deep-Tech-Study-Finland-2025.pdf" target="_blank" rel="noopener">Deep Tech Study Finland 2025</a>, Tesi and partners</th><td data-label="Date">December 11, 2025</td><td data-label="Why it matters">Shows how much of the growth is science-based, and how few large rounds drive it</td></tr>
+</tbody></table></div>
+<h3>Articles and posts worth your time</h3>
+<div class="scroll"><table class="grid stack "><thead><tr><th scope="col">Piece</th><th scope="col">Date</th><th scope="col">Why read it</th></tr></thead><tbody><tr><th scope="row"><a href="https://relefymedia.com/markets/finnish-startups-have-the-money-to-start-not-the-money-to-stay/" target="_blank" rel="noopener">Finnish startups have the money to start, not the money to stay</a>, The Relevant Company</th><td data-label="Date">November 24, 2026</td><td data-label="Why read it">Argues that the funding gap has moved from first rounds to growth rounds; published by a content marketing firm</td></tr>
+<tr><th scope="row"><a href="https://www.aalto.fi/en/news/aalto-ranks-third-in-europe-for-university-spinout-funding-this-is-the-recipe-for-creating-new" target="_blank" rel="noopener">Aalto’s recipe for creating new companies</a>, Aalto University</th><td data-label="Date">November 3, 2026</td><td data-label="Why read it">How one university explains its spinout record, in its own words</td></tr>
+<tr><th scope="row"><a href="https://www.investeurope.eu/news/opinion/europe-is-scaling-up-and-so-is-finnish-deep-tech/" target="_blank" rel="noopener">Europe is scaling up, and so is Finnish deep tech</a>, Samuel Wendelin, Tesi</th><td data-label="Date">October 16, 2026</td><td data-label="Why read it">A state investor’s case for patient growth capital</td></tr>
+<tr><th scope="row"><a href="https://www.roschier.com/newsroom/a-founders-mindset-for-finlands-next-chapter" target="_blank" rel="noopener">A founders’ mindset for Finland’s next chapter</a>, Roschier</th><td data-label="Date">March 6, 2026</td><td data-label="Why read it">Peter Vesterbacka and Risto Siilasmaa on ownership, risk and ambition</td></tr>
+<tr><th scope="row"><a href="https://www.deconstructoroffun.com/blog/2025/5/26/the-hard-truth-about-the-finnish-game-industry" target="_blank" rel="noopener">The hard truth about the Finnish game industry</a>, Michail Katkoff</th><td data-label="Date">May 26, 2025</td><td data-label="Why read it">A critical insider’s view of the sector that first made Finland famous</td></tr>
+<tr><th scope="row"><a href="https://www.thepeakmagazine.com.sg/lifestyle/how-finland-a-small-risk-conservative-nation-became-a-hotbed-for-startups" target="_blank" rel="noopener">How Finland became a hotbed for startups</a>, Yunita Ong</th><td data-label="Date">November 23, 2018</td><td data-label="Why read it">Older, but a clear account of Nokia’s decline, student activism and public funding</td></tr>
+</tbody></table></div>
+</section>
+
+  <section class="shell" id="about">
+<h2>About this page</h2>
+<p>This is a snapshot from December 31, 2026, not a live database. Nothing here is investment advice. Any opinions are my own and based on the best available publicly disclosed information.</p>
+</section>
+
+  <section class="close">
+    <div class="shell">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Questions or corrections? Write to me.</h2>
+      <div class="contact">
+        <a href="mailto:william.cardwell@gmail.com">william.cardwell@gmail.com</a>
+        <a href="index.html">&larr; Back to the main page</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
