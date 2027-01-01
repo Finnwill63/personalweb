@@ -5,32 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The portfolio — Will Cardwell</title>
 <meta name="description" content="Roughly twenty-five companies across the Nordics, Baltics and US — digital health, AI and software, marketplaces, climate and education.">
-<link rel="canonical" href="https://willcardwell.com/portfolio.html">
-<meta name="theme-color" content="#E7EBE3">
+<link rel="canonical" href="https://finnwill63.github.io/personalweb/portfolio.html">
+<meta name="theme-color" content="#0F1612">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Will Cardwell">
 <meta property="og:title" content="The portfolio — Will Cardwell">
 <meta property="og:description" content="Twenty-five companies that hand back real work: where my students intern, write theses and sit in on the hard calls.">
-<meta property="og:url" content="https://willcardwell.com/portfolio.html">
+<meta property="og:url" content="https://finnwill63.github.io/personalweb/portfolio.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E7EBE3'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' fill='%2316211B' text-anchor='middle'%3EW%3C/text%3E%3Cpath d='M6 20h20' stroke='%232C5AA0' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F1612'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' fill='%23E6ECE2' text-anchor='middle'%3EW%3C/text%3E%3Cpath d='M6 20h20' stroke='%2393B7F2' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,50,1;1,9..144,300..800,50,1&family=Spline+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#E7EBE3;
-    --paper-2:#F4F6F0;
-    --ink:#16211B;
-    --graphite:#5B6660;
-    --pencil:#2C5AA0;
+    color-scheme:dark;
+    --paper:#0F1612;      /* page */
+    --paper-2:#161F1A;    /* raised bands */
+    --ink:#E6ECE2;        /* text */
+    --soft:#CBD4CC;       /* longer running text */
+    --graphite:#A3AFA7;   /* secondary text */
+    --pencil:#93B7F2;     /* the blue pencil */
+    --rule:#2C3831;
+    --rule-strong:#56655C;
+    --lit:#E7EBE3;        /* the lit sheet at the end of each page */
+    --lit-ink:#16211B;
+    --lit-graphite:#4A554F;
+    --lit-pencil:#2C5AA0;
 
     --display:"Fraunces","Iowan Old Style",Georgia,serif;
     --body:"Spline Sans","Helvetica Neue",Arial,sans-serif;
     --mono:"Courier Prime","Courier New",monospace;
 
-    --measure:34rem;
-    --gutter:clamp(1.25rem,5vw,4.5rem);
+    --measure:38rem;
+    --gutter:clamp(1.25rem,5vw,4rem);
   }
 
   *,*::before,*::after{box-sizing:border-box}
@@ -38,7 +47,7 @@
 
   body{
     margin:0;background:var(--paper);color:var(--ink);
-    font-family:var(--body);font-weight:300;
+    font-family:var(--body);font-weight:400;
     font-size:clamp(1rem,0.96rem + 0.2vw,1.0625rem);line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
@@ -54,64 +63,63 @@
 
   .annotated{
     display:grid;
-    grid-template-columns:minmax(0,var(--measure)) minmax(0,15rem);
-    gap:clamp(1.5rem,4vw,3.5rem);align-items:start;
+    grid-template-columns:minmax(0,1fr) 15rem;
+    gap:clamp(1.5rem,5vw,4.5rem);align-items:end;
   }
   .note{
-    font-family:var(--mono);font-size:.8125rem;line-height:1.55;color:var(--pencil);
-    padding-left:1rem;border-left:1px solid rgba(44,90,160,.32);
+    font-family:var(--mono);font-size:.9375rem;line-height:1.55;color:var(--pencil);margin:0;
   }
   .note b{font-weight:700;display:block;margin-bottom:.15rem}
 
-  .eyebrow{
-    font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--graphite);margin:0 0 1.25rem;
-  }
+  .eyebrow{font-size:1rem;color:var(--graphite);margin:0 0 .75rem}
 
   section{padding-block:clamp(3rem,7vw,5.5rem)}
-  section + section{border-top:1px solid rgba(22,33,27,.13)}
+  section + section{border-top:1px solid var(--rule)}
 
   .masthead{
-    padding-block:1.5rem 0;display:flex;flex-wrap:wrap;gap:.75rem 2rem;
-    align-items:baseline;justify-content:space-between;
-    font-family:var(--mono);font-size:.8125rem;color:var(--graphite);
+    padding-block:1.25rem 0;display:flex;flex-wrap:wrap;gap:.25rem 2rem;
+    align-items:center;justify-content:space-between;
+    font-family:var(--mono);font-size:.9375rem;color:var(--graphite);
   }
-  .masthead strong{color:var(--ink);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .masthead strong{font-size:1rem;font-weight:700;color:var(--ink)}
+  .masthead strong a{text-decoration:none}
+  .masthead nav{display:flex;flex-wrap:wrap;gap:0 1.75rem}
+  .masthead a{display:inline-block;padding:.6rem 0;color:var(--ink)}
+  .masthead a:hover{color:var(--pencil)}
+  @media (max-width:45rem){.masthead a{padding:.35rem 0}}
+  .masthead a[aria-current]{color:var(--graphite);text-decoration:none}
 
   /* ---------- page head ---------- */
   .pagehead{padding-block:clamp(2.75rem,7vw,5rem) clamp(2.5rem,6vw,4rem)}
   .pagehead h1{
-    font-size:clamp(2rem,1.2rem + 3.4vw,3.4rem);line-height:1.08;
+    font-size:clamp(2.2rem,1.2rem + 3.6vw,4rem);line-height:1.08;
     letter-spacing:-.016em;max-width:17ch;
   }
   .pagehead p{max-width:var(--measure);margin:1.75rem 0 0;font-size:1.0625rem;color:var(--graphite)}
+  .pagehead p.note{margin:0;font-size:.9375rem;color:var(--pencil)}
   .pagehead p em{font-style:normal;color:var(--ink)}
 
   /* ---------- funds ---------- */
   .funds{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:clamp(1.5rem,3vw,2.5rem);margin-top:2rem}
   .fund{border-top:2px solid var(--ink);padding-top:1.05rem}
   .fund h3{font-size:1.3rem;margin-bottom:.15rem}
-  .fund .role{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pencil);display:block;margin-bottom:.7rem}
+  .fund .role{font-family:var(--mono);font-size:.9375rem;color:var(--pencil);display:block;margin-bottom:.7rem}
   .fund p{margin:0}
 
   /* ---------- company index ---------- */
   .sector{margin-top:3rem}
   .sector:first-of-type{margin-top:2.25rem}
-  .sector > h3{
-    font-family:var(--mono);font-weight:700;font-size:.75rem;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--graphite);
-    padding-bottom:.7rem;border-bottom:1px solid rgba(22,33,27,.3);
-  }
+  .sector > h3{font-size:1.35rem;font-style:italic;color:var(--graphite);padding-bottom:.8rem;border-bottom:1px solid var(--rule-strong)}
+  .h2{font-size:clamp(1.8rem,1.3rem + 1.9vw,2.9rem);line-height:1.16;letter-spacing:-.01em;max-width:30ch}
 
   .co{
     display:grid;
-    grid-template-columns:minmax(0,1fr) 9.5rem;
+    grid-template-columns:minmax(0,1fr) 12rem;
     gap:1rem clamp(1.25rem,3vw,2.5rem);
     align-items:baseline;
     padding-block:1.15rem;
-    border-bottom:1px solid rgba(22,33,27,.13);
+    border-bottom:1px solid var(--rule);
   }
-  .co:nth-child(even){background:rgba(244,246,240,.5)}
   .co h4{
     margin:0 0 .15rem;font-family:var(--display);font-weight:400;
     font-variation-settings:"SOFT" 50,"WONK" 1;
@@ -123,7 +131,7 @@
     transition:background-size .25s ease}
   .co h4 a:hover{color:var(--pencil);background-size:100% 1px}
   .co .tag{
-    font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;
+    font-family:var(--mono);font-size:.9375rem;
     color:var(--graphite);text-align:right;
   }
   .co .tag.board{color:var(--pencil)}
@@ -135,16 +143,18 @@
   .outcomes li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:1px;background:var(--pencil)}
   .outcomes strong{font-weight:500}
 
-  /* ---------- close ---------- */
-  .close{background:var(--ink);color:var(--paper-2)}
-  .close .eyebrow{color:rgba(231,235,227,.6)}
-  .close h2{font-size:clamp(1.6rem,1.2rem + 1.8vw,2.6rem);line-height:1.16;max-width:22ch}
-  .close p{max-width:var(--measure);margin-top:1.5rem;color:rgba(231,235,227,.78)}
-  .close a{color:var(--paper-2);text-decoration-color:rgba(231,235,227,.55)}
-  .close a:hover{color:#fff}
-  .contact{margin-top:1.75rem;font-family:var(--mono);font-size:1rem;display:grid;gap:.4rem}
-
-  footer{padding-block:2.25rem;font-family:var(--mono);font-size:.75rem;color:var(--graphite);line-height:1.7}
+  /* ---------- close: the lit sheet ---------- */
+  .close{background:var(--lit);color:var(--lit-ink);padding-block:clamp(4rem,8vw,6.5rem) 3rem;border:0}
+  .close h2{font-size:clamp(2.1rem,1.3rem + 2.9vw,3.75rem);line-height:1.1;letter-spacing:-.015em;max-width:22ch;margin:0}
+  .close p{max-width:var(--measure);margin:1.5rem 0 0}
+  .close .eyebrow{max-width:none;margin:0 0 .75rem;color:var(--lit-graphite)}
+  .close a{color:var(--lit-ink);text-decoration-color:var(--lit-pencil)}
+  .close a:hover{color:var(--lit-pencil)}
+  .close a:focus-visible{outline-color:var(--lit-pencil)}
+  .contact{margin-top:2rem;font-family:var(--mono);font-size:clamp(1rem,.9rem + .6vw,1.3rem);display:grid;justify-items:start;gap:.2rem}
+  .contact a{padding:.5rem 0;overflow-wrap:anywhere}
+  .contact span{font-size:1rem;color:var(--lit-graphite)}
+  footer{margin-top:clamp(3rem,7vw,5.5rem);font-size:.9375rem;color:var(--lit-graphite);line-height:1.6}
 
   @media (max-width:52rem){
     .annotated{grid-template-columns:minmax(0,1fr)}
@@ -158,7 +168,11 @@
 
 <header class="masthead shell">
   <strong><a href="index.html">Will Cardwell</a></strong>
-  <span>The portfolio</span>
+  <nav aria-label="Site">
+    <a href="portfolio.html" aria-current="page">The portfolio</a>
+    <a href="ecosystem.html">Finland&rsquo;s startup ecosystem</a>
+    <a href="#write">Get in touch</a>
+  </nav>
 </header>
 
 <main>
@@ -182,16 +196,16 @@
 
   <!-- FUNDS -->
   <section class="shell">
-    <p class="eyebrow">Where the capital comes from</p>
+    <h2 class="h2">Where the capital comes from</h2>
     <div class="funds">
       <article class="fund">
         <h3>Metl Venture Partners</h3>
-        <span class="role">Managing Partner</span>
+        <span class="role">Partner</span>
         <p>A &euro;50M seed fund connecting Nordic, Baltic and Luxembourg healthtech with the Indian market. Currently fundraising.</p>
       </article>
       <article class="fund">
         <h3>Courage Ventures Funds</h3>
-        <span class="role">Managing Partner</span>
+        <span class="role">Partner</span>
         <p>Seed-stage digital health, education and climate technology across Finland and the US. In its exit phase.</p>
       </article>
       <article class="fund">
@@ -205,7 +219,7 @@
   <!-- COMPANIES -->
   <section class="shell">
     <p class="eyebrow">The current portfolio</p>
-    <h2 style="font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);line-height:1.2;max-width:28ch">Four sectors. Some because someone ends up measurably better off, some because the return was compelling on its own.</h2>
+    <h2 class="h2">Four sectors. Some because someone ends up measurably better off, some because the return was compelling on its own.</h2>
 
     <div class="sector">
       <h3>Digital health &amp; life sciences</h3>
@@ -223,7 +237,7 @@
       </div>
       <div class="co">
         <div><h4><a href="https://www.saebo.com" target="_blank" rel="noopener">Saebo</a></h4><p>Award-winning devices for stroke and neurological rehabilitation, from clinic to home.</p></div>
-        <span class="tag board">Investor &amp; board</span>
+        <span class="tag board">Board</span>
       </div>
     </div>
 
@@ -301,7 +315,7 @@
   </section>
 
   <!-- CLOSE -->
-  <section class="close">
+  <section class="close" id="write">
     <div class="shell">
       <p class="eyebrow">For students and program partners</p>
       <h2>If one of these is close to what you want to work on, say so.</h2>
@@ -310,14 +324,11 @@
         <a href="mailto:william.cardwell@gmail.com">william.cardwell@gmail.com</a>
         <a href="index.html">&larr; Back to the mindset</a>
       </div>
+      <footer>Holdings are direct or through Metl Venture Partners, Courage Ventures and Open Circle Capital.</footer>
     </div>
   </section>
 
 </main>
-
-<footer class="shell">
-  Holdings are direct or through Metl Venture Partners, Courage Ventures and Open Circle Capital.
-</footer>
 
 </body>
 </html>
